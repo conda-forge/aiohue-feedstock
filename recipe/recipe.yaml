@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: aiohue
-  version: "4.9.3"
+  version: "4.9.4"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.io/packages/source/${{ name[0] }}/${{ name }}/aiohue-${{ version }}.tar.gz
-  sha256: f85f136702321e24c8f467c2d5623b82b22cc422a59ba15dfe45fe9d44830efa
+  sha256: 9edf92eb47d76348f31716c7f46b1e62cc692e5ae36328b69b4d2d6ae414da3c
 
 build:
   number: 0
